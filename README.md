@@ -2,7 +2,7 @@
 
 > A companion to SaaSquatch for searchers and acquisition entrepreneurs. SaaSquatch finds companies; **LeadLens decides which ones deserve your next hour**, and shows its work.
 
-Built for the Caprae Capital Full Stack Developer challenge (5-hour build).
+A Python tool that cleans messy lead lists, removes duplicates and ranks them with clear reasons.
 
    **Live demo:** https://lead-lens.onrender.com (the first load can take about a minute; click "Load synthetic sample" to start)
 
