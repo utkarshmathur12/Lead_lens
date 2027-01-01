@@ -77,3 +77,11 @@ FastAPI (Python) + SQLite (WAL) + a single-file vanilla JS front end. Server-sid
 3. CRM push (HubSpot / Pipedrive) and email-verification (MX/SMTP) checks.
 4. LLM-assisted outreach personalisation, with the template as the safe fallback.
 5. Auth + multi-user workspaces, Postgres for concurrent writers.
+
+## Screenshots
+
+![Dashboard](screenshots/dashboard.png)
+
+![Score explanation](screenshots/score.png)
+
+![Target profile](screenshots/profile.png)
